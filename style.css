@@ -1,0 +1,676 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 5rem;
+}
+header {
+  background-color: #20231e;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+a.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding-block: 1.625rem;
+}
+.head-list {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  font-family: "PT Serif", serif;
+  list-style: none;
+  color: white;
+}
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 80px;
+  padding-bottom: 140px;
+  text-align: center;
+  background-color: white;
+  h1 {
+    padding-inline: 5rem;
+  }
+}
+.new {
+  background-image: url(./design/background.png);
+  width: 100%;
+  height: 698px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+.write {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  color: white;
+  h1 {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 54px;
+    font-weight: 700;
+    width: 70%;
+  }
+}
+.Findb {
+  margin-top: 30px;
+  border: 1px solid white;
+  background-color: #000000;
+  border-radius: 50px;
+  padding-block: 14px;
+  padding-inline: 5.1875rem;
+  color: white;
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 14px;
+}
+.top {
+  h1 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 46px;
+  }
+}
+.Find {
+  margin-top: 89px;
+  border: 1px solid black;
+  border-radius: 50px;
+  padding-block: 14px;
+  padding-inline: 5.1875rem;
+
+  background-color: #000000;
+  color: white;
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 14px;
+}
+
+.section-box {
+  background-color: #000000;
+}
+.boxes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.box {
+  padding-inline: 80px;
+}
+.box-content {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  h1 {
+    margin-top: 42px;
+    margin-bottom: 15px;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 42px;
+  }
+
+  p {
+    padding-inline: 180px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 18px;
+  }
+}
+.sec-about {
+  background-color: #000000;
+}
+.About {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3.125rem;
+  background-color: #000000;
+}
+.About-text {
+  width: 494px;
+  color: white;
+  h1 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 54px;
+  }
+  h2 {
+    padding-block: 1.625rem;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 27px;
+  }
+  p {
+    padding-bottom: 20px;
+    font-family: "PT Serif", serif;
+    font-weight: 200;
+    font-style: regular;
+    font-size: 18px;
+    color: #fff;
+  }
+}
+.sec-mail {
+  background-color: #000000;
+}
+.About-image {
+  padding-top: 69px;
+  padding-bottom: 138px;
+}
+.organization {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3.125rem;
+}
+.email-img {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  justify-content: center;
+
+  padding-top: 20px;
+}
+
+.org-text {
+  color: white;
+  h1 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 42px;
+  }
+}
+.cap {
+  width: 615px;
+  height: 615px;
+  flex-shrink: 0;
+}
+.email {
+  h3 {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-size: 20px;
+  }
+}
+
+.foot {
+  display: flex;
+
+  justify-content: space-between;
+  gap: 1.875rem;
+  padding-inline: 80px;
+}
+
+.plist {
+  margin-top: 101px;
+  margin-bottom: 46px;
+
+  line-height: 1cm;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: regular;
+  font-size: 14px;
+
+  h3 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 20px;
+  }
+}
+.li {
+  list-style: none;
+}
+.logo {
+  margin-top: 40px;
+  width: 320px;
+  p {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 18px;
+
+    text-align: start;
+  }
+}
+.headtext {
+  margin-top: 101px;
+  h3 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 20px;
+  }
+  p {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 14px;
+  }
+}
+footer {
+  background-color: #000000;
+  color: white;
+  p {
+    text-align: center;
+    margin-top: 18px;
+    padding-bottom: 21px;
+  }
+}
+.Strategies {
+  background-color: #000000;
+}
+.top2 {
+  display: flex;
+  align-items: center;
+
+  gap: 3.125rem;
+  padding-block: 105px;
+  background-color: #000000;
+  color: white;
+  margin-bottom: 49px;
+}
+.Allingham {
+  width: 77ch;
+  text-transform: uppercase;
+  h1 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 54px;
+  }
+}
+.Allingham-text {
+  width: 68ch;
+  p {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 18px;
+  }
+}
+.Build {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5.625rem;
+  padding-top: 41px;
+  padding-bottom: 59px;
+}
+.build-image {
+  width: 502px;
+  height: 607px;
+  border-radius: 127px;
+  overflow: hidden;
+}
+.build-text {
+  h1 {
+    padding-bottom: 23px;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 42px;
+  }
+  p {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 18px;
+    width: 73%;
+  }
+}
+.Together {
+  color: #826f45;
+}
+.Contact-us {
+  border: 1px solid black;
+  border-radius: 50px;
+  padding-block: 14px;
+  padding-inline: 5.9375rem;
+  margin-top: 30px;
+  background-color: #000000;
+  color: white;
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 14px;
+}
+.Singular {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  margin-bottom: 60px;
+}
+.singular-image {
+  width: 502px;
+  height: 587px;
+  border-radius: 127px;
+  overflow: hidden;
+}
+.singular-text {
+  width: 56%;
+  h1 {
+    padding-bottom: 19px;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 42px;
+    width: 70%;
+  }
+  p {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 18px;
+  }
+}
+.employee-backgroung-image {
+  background-image: url(/design//qwe.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.employee {
+  color: white;
+  text-align: center;
+  padding-top: 180px;
+  padding-bottom: 290px;
+  h1 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 54px;
+    padding-bottom: 16px;
+  }
+  p {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 18px;
+    width: 44%;
+    margin-inline: auto;
+  }
+}
+.ul-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 286px;
+
+  margin-bottom: 111px;
+  padding-right: 30px;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: regular;
+  font-size: 22px;
+  li {
+    margin-bottom: 25px;
+  }
+}
+.Logo-heading {
+  text-align: center;
+  padding-top: 88px;
+
+  h1 {
+    padding-top: 50px;
+    padding-bottom: 32px;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 60px;
+  }
+}
+.index {
+  p {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 30px;
+    padding-bottom: 73px;
+  }
+}
+.contact-image {
+  background-image: url(/design/Frame\ 65.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 551px;
+}
+.contact {
+  text-align: center;
+  color: white;
+  padding-top: 183px;
+  h1 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 54px;
+    padding-bottom: 16px;
+  }
+  p {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 18px;
+    width: 50%;
+    margin-inline: auto;
+  }
+}
+.discuss-image {
+  background-color: #000000;
+}
+.Discuss {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.875rem;
+  color: white;
+  h1 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 42px;
+    width: 70%;
+  }
+  h3 {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 24px;
+  }
+}
+.border {
+  border-bottom: 1px solid black;
+}
+.show {
+  display: flex !important;
+}
+.mailbox-text {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding-top: 20px;
+}
+.image-pic {
+  padding-top: 56px;
+  padding-bottom: 35px;
+  width: 615px;
+  height: 615px;
+}
+.second-button {
+  display: none;
+}
+.close {
+  display: none;
+}
+@media (max-width: 80rem) {
+  .cap {
+    width: 450px;
+    height: 450px;
+  }
+}
+@media (max-width: 64rem) {
+  .About {
+    flex-direction: column;
+  }
+  .organization {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+.email {
+  h3 {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-size: 16px;
+  }
+}
+@media (max-width: 768px) {
+  .box-content {
+    p {
+      padding-inline: 0;
+    }
+  }
+  .write {
+    align-items: center;
+    h1 {
+      width: 100%;
+      text-align: center;
+    }
+  }
+  .close {
+    display: block;
+  }
+  .top {
+    h1 {
+      padding-inline: 0;
+    }
+  }
+  .foot {
+    flex-direction: column;
+    text-align: center;
+  }
+  .logo {
+    width: 100%;
+    p {
+      text-align: center;
+    }
+  }
+  .About-text {
+    width: 100%;
+    text-align: center;
+  }
+  .cap {
+    width: 100%;
+    height: 100%;
+  }
+  .second-button {
+    display: block;
+    background-color: red;
+  }
+  .listing {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    inset: 0;
+    background-color: #20231e;
+    z-index: 1000;
+  }
+  .head-list {
+    flex-direction: column;
+  }
+}
+@media (max-width: 33.75rem) {
+  .boxes {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .foot {
+    padding-inline: 0;
+    gap: 1.875em;
+  }
+  .container {
+    padding-inline: 10px;
+  }
+  .write {
+    h1 {
+      font-size: 30px;
+    }
+    p {
+      text-align: center;
+    }
+  }
+  .top {
+    h1 {
+      font-size: 25px;
+    }
+  }
+  .box-content {
+    h1 {
+      font-size: 30px;
+    }
+    p {
+      font-size: 13px;
+    }
+  }
+  .About-text {
+    h1 {
+      font-size: 40px;
+    }
+    h3 {
+      font-size: 20px;
+    }
+    p {
+      font-size: 13px;
+    }
+  }
+  .org-text {
+    h1 {
+      font-size: 29px;
+    }
+  }
+  .plist {
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  .headtext {
+    margin-top: 0px;
+  }
+}
